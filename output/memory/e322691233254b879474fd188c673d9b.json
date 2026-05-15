@@ -1,0 +1,14 @@
+{
+  "characters": [],
+  "concepts": [],
+  "callbacks": [],
+  "facts": [],
+  "tone_profile": {
+    "tone": "Conversational",
+    "sentence_rhythm": "",
+    "diction": [],
+    "forbidden_phrases": [],
+    "sample": ""
+  },
+  "decision_log": []
+}

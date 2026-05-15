@@ -1,0 +1,401 @@
+{
+  "brief": {
+    "topic": "Personal Finance",
+    "reader_profile": "Beginners",
+    "tone": "Conversational",
+    "genre": "Non-fiction",
+    "chapters": 2,
+    "words_per_chapter": 350,
+    "recurring_characters": [],
+    "additional_context": ""
+  },
+  "plan": {
+    "book_title": "Personal Finance Without the Fog",
+    "subtitle": "A beginners story in a conversational voice",
+    "tone_strategy": "Use conversational prose across chapters, glossary, preface, afterword, and cover copy.",
+    "narrative_flow": "Open with atmosphere, pressure the characters with clues and consequences, then resolve the emotional question alongside the external mystery.",
+    "chapters": [
+      {
+        "chapter_number": 1,
+        "title": "The Bell After Rain",
+        "summary": "Advances the central conflict of Personal Finance, deepens the recurring characters, and plants a callback for later payoff.",
+        "key_concepts": [
+          "Personal Finance clue 1",
+          "character motive",
+          "setting detail"
+        ],
+        "callback_targets": [
+          "Bring back the clue or emotional choice introduced in chapter 1"
+        ]
+      },
+      {
+        "chapter_number": 2,
+        "title": "A Name Under the Dust",
+        "summary": "Advances the central conflict of Personal Finance, deepens the recurring characters, and plants a callback for later payoff.",
+        "key_concepts": [
+          "Personal Finance clue 2",
+          "character motive",
+          "setting detail"
+        ],
+        "callback_targets": [
+          "Bring back the clue or emotional choice introduced in chapter 1"
+        ]
+      }
+    ]
+  },
+  "front_matter": [
+    [
+      "Half-title",
+      "Personal Finance Without the Fog\n\nA focused edition shaped for beginners readers."
+    ],
+    [
+      "Title page",
+      "Personal Finance Without the Fog\nA beginners story in a conversational voice\n\nGenerated Edition"
+    ],
+    [
+      "Copyright page",
+      "Copyright (c) 2026. ISBN: 000-0-0000000-0.\nEdition: Generated assessment edition.\nRights notice: all generated text should be reviewed before commercial publication.\nCIP block placeholder: cataloging data may be inserted by the publisher.\nProduction note: this manuscript was assembled from structured agent outputs, persistent memory, and deterministic document rendering."
+    ],
+    [
+      "Dedication",
+      "For the reader who came to personal finance with a real question and enough curiosity to stay with the answer."
+    ],
+    [
+      "Epigraph",
+      "Every useful book begins by listening to its reader; this one listens for conversational clarity."
+    ],
+    [
+      "Foreword",
+      "This non-fiction is designed for beginners and keeps a conversational voice across the full reading experience. The pages ahead preserve the user's context instead of wandering into a generic treatment of personal finance."
+    ],
+    [
+      "Preface",
+      "The purpose of this edition is direct: turn the prompt into a coherent book with continuity, structure, and a consistent voice. Each section is built to serve the topic named by the user, while the surrounding matter gives the manuscript the shape of a finished publication."
+    ],
+    [
+      "Introduction",
+      "Begin with the central promise: Personal Finance will be handled for beginners in a conversational style. The chapters develop that promise through ordered progression, callbacks, and a final assembly pass that removes exact repetition."
+    ]
+  ],
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "The Bell After Rain",
+      "summary": "Advances the central conflict of Personal Finance, deepens the recurring characters, and plants a callback for later payoff.",
+      "sections": [
+        "Opening Image",
+        "Clue",
+        "Character Pressure",
+        "Hook"
+      ],
+      "body": "Chapter 1: The Bell After Rain\n\nRain had left the hill town shining like a secret someone had almost told. Mira noticed it first in the square: the clock above the tea shop had stopped at 4:17, though every bell in town insisted it was nearly evening.\n\nJonas arrived with his coat buttoned wrong and a folded notice tucked inside his sleeve. He tried to smile before speaking, which told Mira the news was worse than he wanted it to be.\n\n'The Bell After Rain does not sound like an accident,' Mira said. The words felt too large for the quiet street, but once they were spoken, the town seemed to lean closer.\n\nAdvances the central conflict of Personal Finance, deepens the recurring characters, and plants a callback for later payoff.\n\nThe first clue was small enough to dismiss: a streak of blue wax on the clockmaker's step, the same color as the candles burned every year for the founders' vigil. The second clue was harder to ignore. Someone had scratched Mira's initials into the brass plate beneath the stopped clock.\n\nJonas wanted to go to the constable. Mira wanted one honest minute to think. Between those two wants sat the real trouble: years ago, before either of them had learned how silence grows teeth, they had promised never to enter the clock tower again.\n\nInside the tower, the air smelled of dust, rainwater, and old metal. Every stair complained under their feet. Halfway up, Jonas touched the wall and came away with blue wax on his thumb.\n\nThe room at the top was not empty. A ledger lay open on the workbench, its pages curled from damp. Names filled the left column; debts filled the right. At the bottom, in a hand Mira recognized from childhood, someone had written: paid when the bell returns.\n\nMira did not say what the handwriting meant. Not yet. Stories in hill towns were dangerous when spoken too early, and this one had already found its way into the machinery.\n\nLater, when Mira tried to make sense of the ledger, one practical detail mattered: A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.\n\nBy the time they climbed down, the square had filled with lamplight. Jonas walked beside Mira without asking the question both of them could hear.\n\nThe stopped clock watched them from above the tea shop. Then, once, softly enough that only the guilty would notice, it ticked.\n\nThis is where an earlier thread comes back: Bring back the clue or emotional choice introduced in chapter 1. The callback matters because money advice only works when it remembers your actual life.\n\nBefore you move on, write down the one action this chapter earned. Keep it small enough that you can do it before momentum fades.",
+      "citations": [
+        {
+          "source_id": "cfpb-budgeting-0",
+          "title": "Consumer Financial Protection Bureau: Budgeting and Saving",
+          "author": null,
+          "url": "https://www.consumerfinance.gov/consumer-tools/budgeting/",
+          "publisher": "Consumer Financial Protection Bureau",
+          "year": 2025,
+          "excerpt": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent."
+        },
+        {
+          "source_id": "sec-investor-0",
+          "title": "SEC Investor.gov: Beginners' Guide to Asset Allocation",
+          "author": null,
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "year": 2025,
+          "excerpt": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals."
+        },
+        {
+          "source_id": "fdic-credit-0",
+          "title": "FDIC Money Smart: Credit Reports and Scores",
+          "author": null,
+          "url": "https://www.fdic.gov/resources/consumers/money-smart/",
+          "publisher": "Federal Deposit Insurance Corporation",
+          "year": 2025,
+          "excerpt": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles."
+        },
+        {
+          "source_id": "treasury-savings-0",
+          "title": "U.S. Treasury: Savings Bonds and Saving Basics",
+          "author": null,
+          "url": "https://treasurydirect.gov/",
+          "publisher": "U.S. Department of the Treasury",
+          "year": 2025,
+          "excerpt": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses."
+        },
+        {
+          "source_id": "irs-tax-0",
+          "title": "IRS: Tax Withholding Estimator Overview",
+          "author": null,
+          "url": "https://www.irs.gov/individuals/tax-withholding-estimator",
+          "publisher": "Internal Revenue Service",
+          "year": 2025,
+          "excerpt": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes."
+        }
+      ],
+      "callbacks_used": [
+        "Bring back the clue or emotional choice introduced in chapter 1"
+      ],
+      "word_count": 484
+    },
+    {
+      "chapter_number": 2,
+      "title": "A Name Under the Dust",
+      "summary": "Advances the central conflict of Personal Finance, deepens the recurring characters, and plants a callback for later payoff.",
+      "sections": [
+        "Opening Image",
+        "Clue",
+        "Character Pressure",
+        "Hook"
+      ],
+      "body": "Chapter 2: A Name Under the Dust\n\n'A Name Under the Dust does not sound like an accident,' Mira said.",
+      "citations": [
+        {
+          "source_id": "cfpb-budgeting-0",
+          "title": "Consumer Financial Protection Bureau: Budgeting and Saving",
+          "author": null,
+          "url": "https://www.consumerfinance.gov/consumer-tools/budgeting/",
+          "publisher": "Consumer Financial Protection Bureau",
+          "year": 2025,
+          "excerpt": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent."
+        },
+        {
+          "source_id": "sec-investor-0",
+          "title": "SEC Investor.gov: Beginners' Guide to Asset Allocation",
+          "author": null,
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "year": 2025,
+          "excerpt": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals."
+        },
+        {
+          "source_id": "fdic-credit-0",
+          "title": "FDIC Money Smart: Credit Reports and Scores",
+          "author": null,
+          "url": "https://www.fdic.gov/resources/consumers/money-smart/",
+          "publisher": "Federal Deposit Insurance Corporation",
+          "year": 2025,
+          "excerpt": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles."
+        },
+        {
+          "source_id": "treasury-savings-0",
+          "title": "U.S. Treasury: Savings Bonds and Saving Basics",
+          "author": null,
+          "url": "https://treasurydirect.gov/",
+          "publisher": "U.S. Department of the Treasury",
+          "year": 2025,
+          "excerpt": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses."
+        },
+        {
+          "source_id": "irs-tax-0",
+          "title": "IRS: Tax Withholding Estimator Overview",
+          "author": null,
+          "url": "https://www.irs.gov/individuals/tax-withholding-estimator",
+          "publisher": "Internal Revenue Service",
+          "year": 2025,
+          "excerpt": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes."
+        }
+      ],
+      "callbacks_used": [
+        "Bring back the clue or emotional choice introduced in chapter 1",
+        "Bring back the clue or emotional choice introduced in chapter 1",
+        "Carry forward the action from 'The Bell After Rain'."
+      ],
+      "word_count": 20
+    }
+  ],
+  "back_matter": [
+    [
+      "Afterword",
+      "The book closes by returning to the reader's original need. Personal Finance has been shaped into a sequence that can be reread, revised, and extended without losing the tone requested at the start."
+    ],
+    [
+      "Appendix",
+      "Use this appendix as a practical companion: review the main chapter sequence, identify the most useful section, note one question that remains, and mark any passage that should be customized before publication."
+    ],
+    [
+      "Glossary",
+      "Personal Finance clue 1: Core concept for Personal Finance.\ncharacter motive: Core concept for Personal Finance.\nsetting detail: Core concept for Personal Finance.\nPersonal Finance clue 2: Core concept for Personal Finance.\nOpening Image: Section theme from chapter 2\nClue: Section theme from chapter 2\nCharacter Pressure: Section theme from chapter 2\nHook: Section theme from chapter 2"
+    ],
+    [
+      "References",
+      "cfpb-budgeting-0. Consumer Financial Protection Bureau: Budgeting and Saving. Consumer Financial Protection Bureau. https://www.consumerfinance.gov/consumer-tools/budgeting/\nsec-investor-0. SEC Investor.gov: Beginners' Guide to Asset Allocation. U.S. Securities and Exchange Commission. https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation\nfdic-credit-0. FDIC Money Smart: Credit Reports and Scores. Federal Deposit Insurance Corporation. https://www.fdic.gov/resources/consumers/money-smart/\ntreasury-savings-0. U.S. Treasury: Savings Bonds and Saving Basics. U.S. Department of the Treasury. https://treasurydirect.gov/\nirs-tax-0. IRS: Tax Withholding Estimator Overview. Internal Revenue Service. https://www.irs.gov/individuals/tax-withholding-estimator"
+    ],
+    [
+      "About the author",
+      "This book was generated by a modular AI production system that plans, researches, writes, humanizes, edits, checks, remembers, evaluates, and assembles manuscripts from a user brief."
+    ],
+    [
+      "Back-cover copy",
+      "Personal Finance gives beginners a conversational path through the subject named in the prompt. Built from the user's context and refined through multiple agent passes, it is designed to feel coherent from half-title to final cover copy."
+    ]
+  ],
+  "memory": {
+    "characters": [],
+    "concepts": [
+      {
+        "name": "Personal Finance clue 1",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "character motive",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "setting detail",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Personal Finance clue 2",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Opening Image",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Clue",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Character Pressure",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Hook",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      }
+    ],
+    "callbacks": [
+      {
+        "callback_id": "cb-1-1",
+        "setup_chapter": 1,
+        "payoff_chapter": 2,
+        "text": "Bring back the clue or emotional choice introduced in chapter 1",
+        "status": "open"
+      },
+      {
+        "callback_id": "cb-2-1",
+        "setup_chapter": 2,
+        "payoff_chapter": 2,
+        "text": "Bring back the clue or emotional choice introduced in chapter 1",
+        "status": "open"
+      },
+      {
+        "callback_id": "chapter-1-payoff",
+        "setup_chapter": 1,
+        "payoff_chapter": 2,
+        "text": "Carry forward the action from 'The Bell After Rain'.",
+        "status": "open"
+      },
+      {
+        "callback_id": "chapter-2-payoff",
+        "setup_chapter": 2,
+        "payoff_chapter": 3,
+        "text": "Carry forward the action from 'A Name Under the Dust'.",
+        "status": "open"
+      }
+    ],
+    "facts": [
+      {
+        "fact_id": "fact-1-0",
+        "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+        "citation_id": "cfpb-budgeting-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-1-1",
+        "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+        "citation_id": "sec-investor-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-1-2",
+        "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+        "citation_id": "fdic-credit-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-2-0",
+        "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+        "citation_id": "cfpb-budgeting-0",
+        "chapter_introduced": 2,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-2-1",
+        "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+        "citation_id": "sec-investor-0",
+        "chapter_introduced": 2,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-2-2",
+        "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+        "citation_id": "fdic-credit-0",
+        "chapter_introduced": 2,
+        "confidence": 0.8
+      }
+    ],
+    "tone_profile": {
+      "tone": "Conversational",
+      "sentence_rhythm": "Mix short guidance with medium-length explanation; avoid stacked parallel triads.",
+      "diction": [
+        "plainspoken",
+        "warm",
+        "specific"
+      ],
+      "forbidden_phrases": [
+        "it's important to note",
+        "delve into",
+        "in today's fast-paced world",
+        "landscape of",
+        "unlock the power"
+      ],
+      "sample": "You do not need to become a different person to get better at personal finance; you need a system that meets you where you are."
+    },
+    "decision_log": [
+      {
+        "timestamp": "2026-05-15T17:41:42.614967+00:00",
+        "agent": "memory_keeper",
+        "decision": "Updated tonality fingerprint",
+        "rationale": "Conversational"
+      },
+      {
+        "timestamp": "2026-05-15T17:41:46.266390+00:00",
+        "agent": "memory_keeper",
+        "decision": "Absorbed chapter 1",
+        "rationale": "Updated concept bible and callback index after final chapter pass."
+      },
+      {
+        "timestamp": "2026-05-15T17:41:49.785869+00:00",
+        "agent": "memory_keeper",
+        "decision": "Absorbed chapter 2",
+        "rationale": "Updated concept bible and callback index after final chapter pass."
+      }
+    ]
+  },
+  "artifact_base_name": "personal-finance-without-the-fog-beginners-conversational"
+}

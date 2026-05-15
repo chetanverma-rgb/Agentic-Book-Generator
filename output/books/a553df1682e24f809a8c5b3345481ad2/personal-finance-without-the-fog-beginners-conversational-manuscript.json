@@ -1,0 +1,405 @@
+{
+  "brief": {
+    "topic": "Personal Finance",
+    "reader_profile": "Beginners",
+    "tone": "Conversational",
+    "genre": "Non-fiction",
+    "chapters": 2,
+    "words_per_chapter": 350,
+    "recurring_characters": [],
+    "additional_context": ""
+  },
+  "plan": {
+    "book_title": "Personal Finance Without the Fog",
+    "subtitle": "A beginners guide in a conversational voice",
+    "tone_strategy": "Use conversational prose across chapters, glossary, preface, afterword, and cover copy.",
+    "narrative_flow": "Move from orientation to action, then from action to maintenance and confident judgment.",
+    "chapters": [
+      {
+        "chapter_number": 1,
+        "title": "Start Where You Are",
+        "summary": "Builds a practical beginner-friendly layer of Personal Finance, with concrete examples and a clear next step.",
+        "key_concepts": [
+          "Personal Finance principle 1",
+          "habits",
+          "trade-offs"
+        ],
+        "callback_targets": [
+          "Revisit the simple choice introduced in chapter 1"
+        ]
+      },
+      {
+        "chapter_number": 2,
+        "title": "The Map of Your Money",
+        "summary": "Builds a practical beginner-friendly layer of Personal Finance, with concrete examples and a clear next step.",
+        "key_concepts": [
+          "Personal Finance principle 2",
+          "habits",
+          "trade-offs"
+        ],
+        "callback_targets": [
+          "Revisit the simple choice introduced in chapter 1"
+        ]
+      }
+    ]
+  },
+  "front_matter": [
+    [
+      "Half-title",
+      "Personal Finance Without the Fog"
+    ],
+    [
+      "Title page",
+      "Personal Finance Without the Fog\nA beginners guide in a conversational voice\n\nGenerated Edition"
+    ],
+    [
+      "Copyright page",
+      "Copyright (c) 2026. ISBN: 000-0-0000000-0. Edition: Assessment MVP. All rights reserved. CIP block placeholder."
+    ],
+    [
+      "Dedication",
+      "For readers taking the first honest step."
+    ],
+    [
+      "Epigraph",
+      "Small decisions become a life when they are repeated with care."
+    ],
+    [
+      "Foreword",
+      "This non-fiction book is designed for beginners and keeps a conversational tone from first page to back cover."
+    ],
+    [
+      "Preface",
+      "This book favors usable clarity over performance. Each chapter closes with a decision small enough to carry into the week."
+    ],
+    [
+      "Acknowledgments",
+      "Created by a multi-agent AI pipeline with planning, retrieval, memory, humanization, editing, fact checking, and assembly stages."
+    ],
+    [
+      "Introduction",
+      "You are about to build a working relationship with personal finance, one chapter at a time."
+    ]
+  ],
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Start Where You Are",
+      "summary": "Builds a practical beginner-friendly layer of Personal Finance, with concrete examples and a clear next step.",
+      "sections": [
+        "Orientation",
+        "Grounded Principle",
+        "Practice",
+        "Continuity"
+      ],
+      "body": "Chapter 1: Start Where You Are\n\nIf you are new to personal finance, this chapter keeps the promise simple: make the next decision clearer than the last one.\n\nBuilds a practical beginner-friendly layer of Personal Finance, with concrete examples and a clear next step.\n\nHere is the useful bit: A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.\n\nHere is the useful bit: Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.\n\nHere is the useful bit: Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.\n\nStart with a small inventory. Write down what comes in, what goes out, what you owe, and what you already have working in your favor.\n\nThen choose one lever. Beginners often try to fix everything at once, which makes the whole project feel heavier than it needs to be.\n\nThe move that works is almost annoyingly plain: pick one habit, give it a weekly appointment, and let the evidence build.\n\nBy the end of the chapter, you should have a decision you can make this week and a reason that decision fits the larger book.\n\nPicture the reader at the end of an ordinary week, not a dramatic turning point. The question is not whether personal finance has suddenly become easy; it is whether one decision now has a name, a place, and a next step.\n\nFor beginners, the useful move is to make the invisible visible. Write the choice on paper, attach a number or deadline to it, and notice what becomes less vague once it is outside your head.\n\nA second pass through the idea should feel calmer than the first. If chapter 1 gives you a rule, test it against a normal Tuesday: a bill, a delay, a tempting shortcut, or a conversation with a careful friend.\n\nThis is where an earlier thread comes back: Revisit the simple choice introduced in chapter 1. The callback matters because money advice only works when it remembers your actual life.\n\nBefore you move on, write down the one action this chapter earned. Keep it small enough that you can do it before momentum fades.",
+      "citations": [
+        {
+          "source_id": "cfpb-budgeting-0",
+          "title": "Consumer Financial Protection Bureau: Budgeting and Saving",
+          "author": null,
+          "url": "https://www.consumerfinance.gov/consumer-tools/budgeting/",
+          "publisher": "Consumer Financial Protection Bureau",
+          "year": 2025,
+          "excerpt": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent."
+        },
+        {
+          "source_id": "sec-investor-0",
+          "title": "SEC Investor.gov: Beginners' Guide to Asset Allocation",
+          "author": null,
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "year": 2025,
+          "excerpt": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals."
+        },
+        {
+          "source_id": "fdic-credit-0",
+          "title": "FDIC Money Smart: Credit Reports and Scores",
+          "author": null,
+          "url": "https://www.fdic.gov/resources/consumers/money-smart/",
+          "publisher": "Federal Deposit Insurance Corporation",
+          "year": 2025,
+          "excerpt": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles."
+        },
+        {
+          "source_id": "irs-tax-0",
+          "title": "IRS: Tax Withholding Estimator Overview",
+          "author": null,
+          "url": "https://www.irs.gov/individuals/tax-withholding-estimator",
+          "publisher": "Internal Revenue Service",
+          "year": 2025,
+          "excerpt": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes."
+        },
+        {
+          "source_id": "treasury-savings-0",
+          "title": "U.S. Treasury: Savings Bonds and Saving Basics",
+          "author": null,
+          "url": "https://treasurydirect.gov/",
+          "publisher": "U.S. Department of the Treasury",
+          "year": 2025,
+          "excerpt": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses."
+        }
+      ],
+      "callbacks_used": [
+        "Revisit the simple choice introduced in chapter 1"
+      ],
+      "word_count": 400
+    },
+    {
+      "chapter_number": 2,
+      "title": "The Map of Your Money",
+      "summary": "Builds a practical beginner-friendly layer of Personal Finance, with concrete examples and a clear next step.",
+      "sections": [
+        "Orientation",
+        "Grounded Principle",
+        "Practice",
+        "Continuity"
+      ],
+      "body": "Chapter 2: The Map of Your Money\n\nIf you are new to personal finance, this chapter keeps the promise simple: make the next decision clearer than the last one.\n\nBuilds a practical beginner-friendly layer of Personal Finance, with concrete examples and a clear next step.\n\nHere is the useful bit: A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.\n\nHere is the useful bit: Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.\n\nHere is the useful bit: Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.\n\nStart with a small inventory. Write down what comes in, what goes out, what you owe, and what you already have working in your favor.\n\nThen choose one lever. Beginners often try to fix everything at once, which makes the whole project feel heavier than it needs to be.\n\nThe move that works is almost annoyingly plain: pick one habit, give it a weekly appointment, and let the evidence build.\n\nBy the end of the chapter, you should have a decision you can make this week and a reason that decision fits the larger book.\n\nPicture the reader at the end of an ordinary week, not a dramatic turning point. The question is not whether personal finance has suddenly become easy; it is whether one decision now has a name, a place, and a next step.\n\nFor beginners, the useful move is to make the invisible visible. Write the choice on paper, attach a number or deadline to it, and notice what becomes less vague once it is outside your head.\n\nA second pass through the idea should feel calmer than the first. If chapter 2 gives you a rule, test it against a normal Tuesday: a bill, a delay, a tempting shortcut, or a conversation with a careful friend.\n\nThis is where an earlier thread comes back: Revisit the simple choice introduced in chapter 1. The callback matters because money advice only works when it remembers your actual life.\n\nBefore you move on, write down the one action this chapter earned. Keep it small enough that you can do it before momentum fades.",
+      "citations": [
+        {
+          "source_id": "cfpb-budgeting-0",
+          "title": "Consumer Financial Protection Bureau: Budgeting and Saving",
+          "author": null,
+          "url": "https://www.consumerfinance.gov/consumer-tools/budgeting/",
+          "publisher": "Consumer Financial Protection Bureau",
+          "year": 2025,
+          "excerpt": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent."
+        },
+        {
+          "source_id": "sec-investor-0",
+          "title": "SEC Investor.gov: Beginners' Guide to Asset Allocation",
+          "author": null,
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "year": 2025,
+          "excerpt": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals."
+        },
+        {
+          "source_id": "irs-tax-0",
+          "title": "IRS: Tax Withholding Estimator Overview",
+          "author": null,
+          "url": "https://www.irs.gov/individuals/tax-withholding-estimator",
+          "publisher": "Internal Revenue Service",
+          "year": 2025,
+          "excerpt": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes."
+        },
+        {
+          "source_id": "treasury-savings-0",
+          "title": "U.S. Treasury: Savings Bonds and Saving Basics",
+          "author": null,
+          "url": "https://treasurydirect.gov/",
+          "publisher": "U.S. Department of the Treasury",
+          "year": 2025,
+          "excerpt": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses."
+        },
+        {
+          "source_id": "fdic-credit-0",
+          "title": "FDIC Money Smart: Credit Reports and Scores",
+          "author": null,
+          "url": "https://www.fdic.gov/resources/consumers/money-smart/",
+          "publisher": "Federal Deposit Insurance Corporation",
+          "year": 2025,
+          "excerpt": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles."
+        }
+      ],
+      "callbacks_used": [
+        "Revisit the simple choice introduced in chapter 1",
+        "Revisit the simple choice introduced in chapter 1",
+        "Carry forward the action from 'Start Where You Are'."
+      ],
+      "word_count": 399
+    }
+  ],
+  "back_matter": [
+    [
+      "Afterword",
+      "The work of personal finance continues after the last page: review, adjust, and keep the system humane."
+    ],
+    [
+      "Appendix",
+      "Use this checklist: list income, list obligations, choose one improvement, review weekly, repeat monthly."
+    ],
+    [
+      "Glossary",
+      "Personal Finance principle 1: Core concept for Personal Finance.\nhabits: Core concept for Personal Finance.\ntrade-offs: Core concept for Personal Finance.\nPersonal Finance principle 2: Core concept for Personal Finance.\nOrientation: Section theme from chapter 2\nGrounded Principle: Section theme from chapter 2\nPractice: Section theme from chapter 2\nContinuity: Section theme from chapter 2"
+    ],
+    [
+      "References",
+      "cfpb-budgeting-0. Consumer Financial Protection Bureau: Budgeting and Saving. Consumer Financial Protection Bureau. https://www.consumerfinance.gov/consumer-tools/budgeting/\nsec-investor-0. SEC Investor.gov: Beginners' Guide to Asset Allocation. U.S. Securities and Exchange Commission. https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation\nfdic-credit-0. FDIC Money Smart: Credit Reports and Scores. Federal Deposit Insurance Corporation. https://www.fdic.gov/resources/consumers/money-smart/\nirs-tax-0. IRS: Tax Withholding Estimator Overview. Internal Revenue Service. https://www.irs.gov/individuals/tax-withholding-estimator\ntreasury-savings-0. U.S. Treasury: Savings Bonds and Saving Basics. U.S. Department of the Treasury. https://treasurydirect.gov/"
+    ],
+    [
+      "About the author",
+      "This book was generated by a modular AI book production system built for transparent orchestration and review."
+    ],
+    [
+      "Back-cover copy",
+      "A clear, conversational guide for beginners who want personal finance to feel less mysterious and more manageable."
+    ]
+  ],
+  "memory": {
+    "characters": [],
+    "concepts": [
+      {
+        "name": "Personal Finance principle 1",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "habits",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "trade-offs",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Personal Finance principle 2",
+        "definition": "Core concept for Personal Finance.",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Orientation",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Grounded Principle",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Practice",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      },
+      {
+        "name": "Continuity",
+        "definition": "Section theme from chapter 2",
+        "aliases": [],
+        "first_chapter": 2
+      }
+    ],
+    "callbacks": [
+      {
+        "callback_id": "cb-1-1",
+        "setup_chapter": 1,
+        "payoff_chapter": 2,
+        "text": "Revisit the simple choice introduced in chapter 1",
+        "status": "open"
+      },
+      {
+        "callback_id": "cb-2-1",
+        "setup_chapter": 2,
+        "payoff_chapter": 2,
+        "text": "Revisit the simple choice introduced in chapter 1",
+        "status": "open"
+      },
+      {
+        "callback_id": "chapter-1-payoff",
+        "setup_chapter": 1,
+        "payoff_chapter": 2,
+        "text": "Carry forward the action from 'Start Where You Are'.",
+        "status": "open"
+      },
+      {
+        "callback_id": "chapter-2-payoff",
+        "setup_chapter": 2,
+        "payoff_chapter": 3,
+        "text": "Carry forward the action from 'The Map of Your Money'.",
+        "status": "open"
+      }
+    ],
+    "facts": [
+      {
+        "fact_id": "fact-1-0",
+        "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+        "citation_id": "cfpb-budgeting-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-1-1",
+        "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+        "citation_id": "sec-investor-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-1-2",
+        "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+        "citation_id": "fdic-credit-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-2-0",
+        "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+        "citation_id": "cfpb-budgeting-0",
+        "chapter_introduced": 2,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-2-1",
+        "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+        "citation_id": "sec-investor-0",
+        "chapter_introduced": 2,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-2-2",
+        "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+        "citation_id": "irs-tax-0",
+        "chapter_introduced": 2,
+        "confidence": 0.8
+      }
+    ],
+    "tone_profile": {
+      "tone": "Conversational",
+      "sentence_rhythm": "Mix short guidance with medium-length explanation; avoid stacked parallel triads.",
+      "diction": [
+        "plainspoken",
+        "warm",
+        "specific"
+      ],
+      "forbidden_phrases": [
+        "it's important to note",
+        "delve into",
+        "in today's fast-paced world",
+        "landscape of",
+        "unlock the power"
+      ],
+      "sample": "You do not need to become a different person to get better at personal finance; you need a system that meets you where you are."
+    },
+    "decision_log": [
+      {
+        "timestamp": "2026-05-13T20:56:12.958197+00:00",
+        "agent": "memory_keeper",
+        "decision": "Updated tonality fingerprint",
+        "rationale": "Conversational"
+      },
+      {
+        "timestamp": "2026-05-13T20:56:16.621311+00:00",
+        "agent": "memory_keeper",
+        "decision": "Absorbed chapter 1",
+        "rationale": "Updated concept bible and callback index after final chapter pass."
+      },
+      {
+        "timestamp": "2026-05-13T20:56:20.304469+00:00",
+        "agent": "memory_keeper",
+        "decision": "Absorbed chapter 2",
+        "rationale": "Updated concept bible and callback index after final chapter pass."
+      }
+    ]
+  },
+  "artifact_base_name": "personal-finance-without-the-fog-beginners-conversational"
+}

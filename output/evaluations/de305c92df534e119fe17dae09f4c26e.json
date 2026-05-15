@@ -1,0 +1,35 @@
+{
+  "run_id": "de305c92df534e119fe17dae09f4c26e",
+  "structure": {
+    "score": 1.0,
+    "missing": [],
+    "expected_chapters": 10,
+    "actual_chapters": 10
+  },
+  "tone": {
+    "score": 1.0,
+    "markers": [
+      "you",
+      "plain",
+      "small",
+      "friend"
+    ],
+    "target": "Conversational"
+  },
+  "ai_tells": {
+    "score": 1.0,
+    "hits": []
+  },
+  "callbacks": {
+    "score": 1.0,
+    "callbacks_indexed": 20,
+    "callbacks_used": 28,
+    "open_callbacks": 20
+  },
+  "factuality": {
+    "score": 1.0,
+    "citation_count": 50,
+    "fabricated_reference_risk": false
+  },
+  "overall_score": 1.0
+}

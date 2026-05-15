@@ -1,0 +1,1012 @@
+{
+  "characters": [],
+  "concepts": [
+    {
+      "name": "Financial literacy defined",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Overcoming financial anxiety",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "The 'why' of personal finance",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Mindset for success",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Introduction to goal setting",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Income vs. Expenses",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Cash flow analysis",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Tracking methods (manual, apps, spreadsheets)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Identifying spending habits",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Fixed vs. variable expenses",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Budgeting methods (50/30/20, zero-based, envelope)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Creating a realistic budget",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Distinguishing wants vs. needs",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Automating bill payments",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Reviewing and adjusting your budget",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Definition and purpose of an emergency fund",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 4
+    },
+    {
+      "name": "Recommended fund size (3-6 months of expenses)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 4
+    },
+    {
+      "name": "High-yield savings accounts",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 4
+    },
+    {
+      "name": "Strategies for rapid fund building",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 4
+    },
+    {
+      "name": "Financial security and peace of mind",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 4
+    },
+    {
+      "name": "Types of debt (credit card, student loan, mortgage)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 5
+    },
+    {
+      "name": "Debt snowball method",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 5
+    },
+    {
+      "name": "Debt avalanche method",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 5
+    },
+    {
+      "name": "Understanding interest rates",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 5
+    },
+    {
+      "name": "Introduction to credit scores and reports",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 5
+    },
+    {
+      "name": "Strategies to avoid future debt",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 5
+    },
+    {
+      "name": "Differentiating short-term vs. long-term goals",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 6
+    },
+    {
+      "name": "Automating savings",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 6
+    },
+    {
+      "name": "High-yield savings accounts revisited",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 6
+    },
+    {
+      "name": "Introduction to compound interest",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 6
+    },
+    {
+      "name": "Saving for major purchases (home, car, education)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 6
+    },
+    {
+      "name": "Investing vs. Saving",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 7
+    },
+    {
+      "name": "Risk and return",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 7
+    },
+    {
+      "name": "Diversification",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 7
+    },
+    {
+      "name": "Stocks, bonds, mutual funds, ETFs (simplified)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 7
+    },
+    {
+      "name": "Starting with index funds",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 7
+    },
+    {
+      "name": "Long-term growth mindset",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 7
+    },
+    {
+      "name": "401(k) and employer match",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 8
+    },
+    {
+      "name": "IRA (Traditional vs. Roth)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 8
+    },
+    {
+      "name": "The power of starting early",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 8
+    },
+    {
+      "name": "Time value of money",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 8
+    },
+    {
+      "name": "Basic retirement planning strategies",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 8
+    },
+    {
+      "name": "Health insurance fundamentals",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 9
+    },
+    {
+      "name": "Auto and home insurance",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 9
+    },
+    {
+      "name": "Life insurance basics",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 9
+    },
+    {
+      "name": "Wills and beneficiaries",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 9
+    },
+    {
+      "name": "Power of attorney",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 9
+    },
+    {
+      "name": "Protecting assets",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 9
+    },
+    {
+      "name": "Regular financial reviews",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Adapting to life changes (job, family, market)",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Continuous financial education",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "When to seek professional advice",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Celebrating financial milestones",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "The holistic view of financial well-being",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Welcome to Your Financial Journey",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Demystifying \"Financial Literacy\"",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Why Your Money Story Matters",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Facing the Fear: Overcoming Financial Anxiety",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Cultivating a Winning Money Mindset",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Your First Step: Defining Your Financial Goals",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Ready, Set, Go!",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "What is Cash Flow, Anyway?",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Your Income: Where Does Your Money Come From?",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Your Expenses: Where Does Your Money Go?",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Tracking Methods: How to Keep Tabs on Your Money",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Identifying Your Spending Habits",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Putting It All Together: Your Cash Flow Analysis",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "From Tracking to Planning: Why Budgeting Matters",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "What is a Budget, Really?",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Wants vs. Needs: The Foundation of Smart Spending",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Choosing Your Budgeting Blueprint: Methods That Work",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "The 50/30/20 Rule",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Zero-Based Budgeting",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "The Envelope System",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Which Method is Right for You?",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Crafting Your Realistic Budget: A Step-by-Step Guide",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Automating Your Financial Flow",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "The Living Document: Reviewing and Adjusting Your Budget",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Your Financial Blueprint for Success",
+      "definition": "Section theme from chapter 3",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Orientation",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Grounded Principle",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Practice",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Continuity",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    }
+  ],
+  "callbacks": [
+    {
+      "callback_id": "cb-1-1",
+      "setup_chapter": 1,
+      "payoff_chapter": 3,
+      "text": "The importance of setting clear financial goals (revisited in Chapter 6)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-1-2",
+      "setup_chapter": 1,
+      "payoff_chapter": 3,
+      "text": "The idea that 'paying yourself first' is a core principle (foundational for Chapter 3 and 6)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-1",
+      "setup_chapter": 2,
+      "payoff_chapter": 4,
+      "text": "The data gathered here is essential for building a personalized budget in Chapter 3",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-2",
+      "setup_chapter": 2,
+      "payoff_chapter": 4,
+      "text": "Understanding spending habits helps identify areas for savings (relevant to Chapter 6)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-3-1",
+      "setup_chapter": 3,
+      "payoff_chapter": 5,
+      "text": "A well-structured budget is crucial for building an emergency fund (Chapter 4)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-3-2",
+      "setup_chapter": 3,
+      "payoff_chapter": 5,
+      "text": "Budgeting provides the 'extra' money needed for debt repayment (Chapter 5) and savings goals (Chapter 6)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-4-1",
+      "setup_chapter": 4,
+      "payoff_chapter": 6,
+      "text": "The emergency fund is a prerequisite before seriously tackling debt (Chapter 5) or investing (Chapter 7)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-4-2",
+      "setup_chapter": 4,
+      "payoff_chapter": 6,
+      "text": "The concept of liquid assets is important for future discussions on investments (Chapter 7)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-5-1",
+      "setup_chapter": 5,
+      "payoff_chapter": 7,
+      "text": "Improving your credit score here can impact future loans (e.g., mortgage discussed implicitly in Chapter 9)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-5-2",
+      "setup_chapter": 5,
+      "payoff_chapter": 7,
+      "text": "Freeing up money from debt payments allows for greater savings and investing (Chapter 6 and 7)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-6-1",
+      "setup_chapter": 6,
+      "payoff_chapter": 8,
+      "text": "The concept of compound interest introduced here is fundamental to understanding investing (Chapter 7) and retirement (Chapter 8)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-6-2",
+      "setup_chapter": 6,
+      "payoff_chapter": 8,
+      "text": "Achieving savings goals builds confidence for more complex financial steps like investing",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-7-1",
+      "setup_chapter": 7,
+      "payoff_chapter": 9,
+      "text": "The principles of compound interest from Chapter 6 are directly applied here",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-7-2",
+      "setup_chapter": 7,
+      "payoff_chapter": 9,
+      "text": "Understanding investment vehicles is crucial for retirement planning (Chapter 8)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-8-1",
+      "setup_chapter": 8,
+      "payoff_chapter": 10,
+      "text": "The investment principles from Chapter 7 are applied to retirement accounts",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-8-2",
+      "setup_chapter": 8,
+      "payoff_chapter": 10,
+      "text": "The importance of consistent contributions ties back to budgeting and saving habits from Chapters 3 and 6",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-9-1",
+      "setup_chapter": 9,
+      "payoff_chapter": 10,
+      "text": "The emergency fund (Chapter 4) provides immediate protection, while insurance offers broader, long-term security",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-9-2",
+      "setup_chapter": 9,
+      "payoff_chapter": 10,
+      "text": "Ensuring beneficiaries are updated connects to the goal-setting and long-term planning discussed throughout the book",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-10-1",
+      "setup_chapter": 10,
+      "payoff_chapter": 10,
+      "text": "This chapter encourages readers to revisit and refine their budget (Chapter 3), emergency fund (Chapter 4), debt strategies (Chapter 5), savings goals (Chapter 6), and investment plans (Chapter 7, 8)",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-10-2",
+      "setup_chapter": 10,
+      "payoff_chapter": 10,
+      "text": "Reinforces the positive mindset and empowerment established in Chapter 1",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-1-payoff",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Carry forward the action from 'The Starting Line: Why Money Matters (and Why It's Not Scary)'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-2-payoff",
+      "setup_chapter": 2,
+      "payoff_chapter": 3,
+      "text": "Carry forward the action from 'Where Does It All Go? Understanding Your Cash Flow'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-3-payoff",
+      "setup_chapter": 3,
+      "payoff_chapter": 4,
+      "text": "Carry forward the action from 'Building Your Financial Blueprint: The Budget That Works for You'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-4-payoff",
+      "setup_chapter": 4,
+      "payoff_chapter": 5,
+      "text": "Carry forward the action from 'Your Safety Net: Building an Emergency Fund'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-5-payoff",
+      "setup_chapter": 5,
+      "payoff_chapter": 6,
+      "text": "Carry forward the action from 'Taming the Debt Monster: Strategies for Getting Out and Staying Out'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-6-payoff",
+      "setup_chapter": 6,
+      "payoff_chapter": 7,
+      "text": "Carry forward the action from 'Smart Savings for Your Dreams: From Short-Term to Long-Term Goals'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-7-payoff",
+      "setup_chapter": 7,
+      "payoff_chapter": 8,
+      "text": "Carry forward the action from 'Investing 101: Your First Steps to Growing Your Money'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-8-payoff",
+      "setup_chapter": 8,
+      "payoff_chapter": 9,
+      "text": "Carry forward the action from 'Planning for Tomorrow: Retirement and Beyond'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-9-payoff",
+      "setup_chapter": 9,
+      "payoff_chapter": 10,
+      "text": "Carry forward the action from 'Protecting Your Future: Insurance and Estate Planning Basics'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-10-payoff",
+      "setup_chapter": 10,
+      "payoff_chapter": 11,
+      "text": "Carry forward the action from 'Your Lifelong Financial Journey: Staying on Track and Adapting'.",
+      "status": "open"
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "fact-1-0",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-1",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-2",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-0",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-1",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-3-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 3,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-3-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 3,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-3-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 3,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-4-0",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 4,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-4-1",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 4,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-4-2",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 4,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-5-0",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 5,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-5-1",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 5,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-5-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 5,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-6-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 6,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-6-1",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 6,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-6-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 6,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-7-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 7,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-7-1",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 7,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-7-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 7,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-8-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 8,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-8-1",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 8,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-8-2",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 8,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-9-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 9,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-9-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 9,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-9-2",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 9,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-10-0",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 10,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-10-1",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 10,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-10-2",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 10,
+      "confidence": 0.8
+    }
+  ],
+  "tone_profile": {
+    "tone": "Conversational",
+    "sentence_rhythm": "Mix short guidance with medium-length explanation; avoid stacked parallel triads.",
+    "diction": [
+      "plainspoken",
+      "warm",
+      "specific"
+    ],
+    "forbidden_phrases": [
+      "it's important to note",
+      "delve into",
+      "in today's fast-paced world",
+      "landscape of",
+      "unlock the power"
+    ],
+    "sample": "You do not need to become a different person to get better at personal finance; you need a system that meets you where you are."
+  },
+  "decision_log": [
+    {
+      "timestamp": "2026-05-13T20:31:22.454022+00:00",
+      "agent": "memory_keeper",
+      "decision": "Updated tonality fingerprint",
+      "rationale": "Conversational"
+    },
+    {
+      "timestamp": "2026-05-13T20:32:32.636525+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 1",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:33:57.930001+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 2",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:35:58.301408+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 3",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:36:05.893943+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 4",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:36:13.150172+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 5",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:36:24.522028+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 6",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:36:32.094981+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 7",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:36:41.090660+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 8",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:36:48.343898+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 9",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-13T20:36:55.318323+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 10",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    }
+  ]
+}

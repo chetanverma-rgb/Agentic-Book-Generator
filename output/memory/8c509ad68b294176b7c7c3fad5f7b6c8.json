@@ -1,0 +1,164 @@
+{
+  "characters": [],
+  "concepts": [
+    {
+      "name": "Personal Finance principle 1",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "habits",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "trade-offs",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Personal Finance principle 2",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Orientation",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Grounded Principle",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Practice",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Continuity",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    }
+  ],
+  "callbacks": [
+    {
+      "callback_id": "cb-1-1",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Revisit the simple choice introduced in chapter 1",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-1",
+      "setup_chapter": 2,
+      "payoff_chapter": 2,
+      "text": "Revisit the simple choice introduced in chapter 1",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-1-payoff",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Carry forward the action from 'Start Where You Are'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-2-payoff",
+      "setup_chapter": 2,
+      "payoff_chapter": 3,
+      "text": "Carry forward the action from 'The Map of Your Money'.",
+      "status": "open"
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "fact-1-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    }
+  ],
+  "tone_profile": {
+    "tone": "Conversational",
+    "sentence_rhythm": "Mix short guidance with medium-length explanation; avoid stacked parallel triads.",
+    "diction": [
+      "plainspoken",
+      "warm",
+      "specific"
+    ],
+    "forbidden_phrases": [
+      "it's important to note",
+      "delve into",
+      "in today's fast-paced world",
+      "landscape of",
+      "unlock the power"
+    ],
+    "sample": "You do not need to become a different person to get better at personal finance; you need a system that meets you where you are."
+  },
+  "decision_log": [
+    {
+      "timestamp": "2026-05-12T20:13:41.395966+00:00",
+      "agent": "memory_keeper",
+      "decision": "Updated tonality fingerprint",
+      "rationale": "Conversational"
+    },
+    {
+      "timestamp": "2026-05-12T20:13:44.609213+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 1",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:13:47.775486+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 2",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    }
+  ]
+}

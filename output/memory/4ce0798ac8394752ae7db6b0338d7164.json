@@ -1,0 +1,540 @@
+{
+  "characters": [],
+  "concepts": [
+    {
+      "name": "Personal Finance principle 1",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "habits",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "trade-offs",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Personal Finance principle 2",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Personal Finance principle 3",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 3
+    },
+    {
+      "name": "Personal Finance principle 4",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 4
+    },
+    {
+      "name": "Personal Finance principle 5",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 5
+    },
+    {
+      "name": "Personal Finance principle 6",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 6
+    },
+    {
+      "name": "Personal Finance principle 7",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 7
+    },
+    {
+      "name": "Personal Finance principle 8",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 8
+    },
+    {
+      "name": "Personal Finance principle 9",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 9
+    },
+    {
+      "name": "Personal Finance principle 10",
+      "definition": "Core concept for Personal Finance.",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Orientation",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Grounded Principle",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Practice",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    },
+    {
+      "name": "Continuity",
+      "definition": "Section theme from chapter 10",
+      "aliases": [],
+      "first_chapter": 10
+    }
+  ],
+  "callbacks": [
+    {
+      "callback_id": "cb-1-1",
+      "setup_chapter": 1,
+      "payoff_chapter": 3,
+      "text": "Revisit the simple choice introduced in chapter 1",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-1",
+      "setup_chapter": 2,
+      "payoff_chapter": 4,
+      "text": "Revisit the simple choice introduced in chapter 1",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-3-1",
+      "setup_chapter": 3,
+      "payoff_chapter": 5,
+      "text": "Revisit the simple choice introduced in chapter 2",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-4-1",
+      "setup_chapter": 4,
+      "payoff_chapter": 6,
+      "text": "Revisit the simple choice introduced in chapter 3",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-5-1",
+      "setup_chapter": 5,
+      "payoff_chapter": 7,
+      "text": "Revisit the simple choice introduced in chapter 4",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-6-1",
+      "setup_chapter": 6,
+      "payoff_chapter": 8,
+      "text": "Revisit the simple choice introduced in chapter 5",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-7-1",
+      "setup_chapter": 7,
+      "payoff_chapter": 9,
+      "text": "Revisit the simple choice introduced in chapter 6",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-8-1",
+      "setup_chapter": 8,
+      "payoff_chapter": 10,
+      "text": "Revisit the simple choice introduced in chapter 7",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-9-1",
+      "setup_chapter": 9,
+      "payoff_chapter": 10,
+      "text": "Revisit the simple choice introduced in chapter 8",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-10-1",
+      "setup_chapter": 10,
+      "payoff_chapter": 10,
+      "text": "Revisit the simple choice introduced in chapter 9",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-1-payoff",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Carry forward the action from 'Start Where You Are'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-2-payoff",
+      "setup_chapter": 2,
+      "payoff_chapter": 3,
+      "text": "Carry forward the action from 'The Map of Your Money'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-3-payoff",
+      "setup_chapter": 3,
+      "payoff_chapter": 4,
+      "text": "Carry forward the action from 'Budgeting That Does Not Feel Like Punishment'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-4-payoff",
+      "setup_chapter": 4,
+      "payoff_chapter": 5,
+      "text": "Carry forward the action from 'Saving for Real Life'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-5-payoff",
+      "setup_chapter": 5,
+      "payoff_chapter": 6,
+      "text": "Carry forward the action from 'Debt, Interest, and Breathing Room'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-6-payoff",
+      "setup_chapter": 6,
+      "payoff_chapter": 7,
+      "text": "Carry forward the action from 'Credit Without Confusion'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-7-payoff",
+      "setup_chapter": 7,
+      "payoff_chapter": 8,
+      "text": "Carry forward the action from 'Investing Before You Feel Ready'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-8-payoff",
+      "setup_chapter": 8,
+      "payoff_chapter": 9,
+      "text": "Carry forward the action from 'Insurance and Risk'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-9-payoff",
+      "setup_chapter": 9,
+      "payoff_chapter": 10,
+      "text": "Carry forward the action from 'Building Systems That Last'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-10-payoff",
+      "setup_chapter": 10,
+      "payoff_chapter": 11,
+      "text": "Carry forward the action from 'Your Next Year With Money'.",
+      "status": "open"
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "fact-1-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-3-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 3,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-3-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 3,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-3-2",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 3,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-4-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 4,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-4-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 4,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-4-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 4,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-5-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 5,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-5-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 5,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-5-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 5,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-6-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 6,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-6-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 6,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-6-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 6,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-7-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 7,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-7-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 7,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-7-2",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 7,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-8-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 8,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-8-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 8,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-8-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 8,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-9-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 9,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-9-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 9,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-9-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 9,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-10-0",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 10,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-10-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 10,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-10-2",
+      "text": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes.",
+      "citation_id": "irs-tax-0",
+      "chapter_introduced": 10,
+      "confidence": 0.8
+    }
+  ],
+  "tone_profile": {
+    "tone": "Conversational",
+    "sentence_rhythm": "Mix short guidance with medium-length explanation; avoid stacked parallel triads.",
+    "diction": [
+      "plainspoken",
+      "warm",
+      "specific"
+    ],
+    "forbidden_phrases": [
+      "it's important to note",
+      "delve into",
+      "in today's fast-paced world",
+      "landscape of",
+      "unlock the power"
+    ],
+    "sample": "You do not need to become a different person to get better at personal finance; you need a system that meets you where you are."
+  },
+  "decision_log": [
+    {
+      "timestamp": "2026-05-12T20:13:41.395966+00:00",
+      "agent": "memory_keeper",
+      "decision": "Updated tonality fingerprint",
+      "rationale": "Conversational"
+    },
+    {
+      "timestamp": "2026-05-12T20:13:44.675973+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 1",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:13:47.853779+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 2",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:13:51.006521+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 3",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:13:54.222189+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 4",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:13:57.374137+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 5",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:14:00.614322+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 6",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:14:04.073918+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 7",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:14:07.253725+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 8",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:14:10.435019+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 9",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-12T20:14:13.588031+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 10",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    }
+  ]
+}

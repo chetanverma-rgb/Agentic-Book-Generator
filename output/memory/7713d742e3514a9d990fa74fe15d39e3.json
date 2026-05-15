@@ -1,0 +1,260 @@
+{
+  "characters": [],
+  "concepts": [
+    {
+      "name": "Light Yagami's intellect and boredom",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "The Death Note's rules and power",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Kira's vision of a crime-free world",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "Shinigami Ryuk's role",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "L's unique detective methods",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "The global impact of Kira's killings",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "L's public challenge to Kira",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "The psychological warfare between Light and L",
+      "definition": "Core concept for Death Note.",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Light Yagami, a mind sharp as a honed blade, found the world of high school a dull whetstone. Days blurred into weeks, a predictable rhythm of classes and homework that left a hollow ache in his formidable intellect. He yearned for a challenge, a purpose to fill the void. Perhaps you've felt that same restless dissatisfaction, that craving for something more than the expected. It was on one such uninspired afternoon, when the world felt particularly flat, that fate—or something far more sinister—dropped a pebble into his quiet pond.",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "A black notebook, an unexpected meteor from a forgotten sky, tumbled into the schoolyard with a soft thud. Light, ever the rationalist, picked it up, curiosity a faint tug. Its cover bore a chilling inscription: \"Death Note.\" Inside, rules, stark and simple as a child's primer, promised unimaginable power. \"The human whose name is written in this note shall die.\" He dismissed it as a morbid prank, a dark joke. Yet, a flicker of possibility, a whisper of the forbidden, urged him to test it. He chose a notorious criminal, a face that glared from every news channel like a persistent stain. Forty seconds later, the news reported the man's sudden, inexplicable death.",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "A cold dread, sharp as a winter wind, swept through Light, quickly followed by an exhilarating rush. The notebook was real. The power, a raw, untamed current, surged through his veins. He experimented further, meticulously noting the specific rule about writing a name and cause of death (cb-1-2). Each successful execution was a hammer blow, forging a terrifying conviction: he held the ultimate tool for justice. Society, he reasoned, was a festering wound, plagued by criminals who slipped through the cracks. He, Light Yagami, would be the surgeon, the cleanser. He would become Kira, a self-proclaimed god, carving a new, crime-free world from the old (cb-1-3).",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "From the shadows, a grotesque silhouette detached itself, coalescing into Ryuk, a Shinigami, a death god. His form, all leathery wings and skeletal grin, and his peculiar apple addiction, were a stark, unsettling counterpoint to Light's calculated precision. Ryuk, the Death Note's original owner, watched with detached amusement (cb-1-4), a cosmic spectator settling in for a show, his eternal boredom momentarily cured. For Light, however, this was destiny, a calling etched in blood. The world, unknowingly, was about to be reshaped, irrevocably, by the hand of its new, self-appointed deity.",
+      "definition": "Section theme from chapter 1",
+      "aliases": [],
+      "first_chapter": 1
+    },
+    {
+      "name": "The world held its breath as isolated deaths of criminals twisted into a terrifying, undeniable pattern. Kira, the unseen executioner, had declared war on the corrupt, turning the globe into his hunting ground. Light Yagami, now Kira, watched the news, chilling satisfaction coiling in his gut, his conviction hardening with each new demise. Ryuk, the Shinigami, floated nearby, his ancient boredom banished. Conventional law enforcement, baffled by traceless murders, found old methods useless. A cold, creeping fear settled over the planet, a shadow stretching across every city, a tightening in the chest you could almost feel.",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "But as darkness deepened, a counterforce stirred from the shadows. His name was L, a figure as shrouded in mystery as Kira himself. No one knew his face, true name, or location. He spoke only through a single, trusted voice, a whisper in the global intelligence network. L, the world’s greatest detective, saw the impossible as a complex puzzle. His methods, far from conventional, often involved him hunched, knees drawn to his chest, perpetually nibbling sweets—a strange tableau for a man shouldering the world's greatest criminal hunt.",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "L’s first move was startlingly swift. He sifted through the geographical spread and precise timing of Kira’s killings, pulling a chilling deduction: Kira wasn't a global phantom, but a single, flesh-and-blood individual operating from Japan's Kanto region. This wasn't intuition; it was cold, unassailable logic, a testament to an intellect that could untangle any knot. Where others saw random acts of terror, L saw hidden threads, invisible logic weaving through the madness.",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "Then came the move that truly stunned the world. L, through a televised broadcast, directly challenged Kira. It was a psychological gambit, a daring declaration of war echoing across every screen. \"Kira, I am L,\" a distorted voice announced, \"and I will hunt you down.\" This wasn't merely a criminal investigation; it was a grand, high-stakes game of chess, justice itself balanced on a knife's edge. Light, watching from his room, felt a jolt—a surge of exhilaration warring with pure outrage. You could feel his blood quicken. This unseen adversary dared to stand against his new world, against his absolute justice.",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    },
+    {
+      "name": "The challenge was set. The intellectual cat-and-mouse game had officially commenced, a deadly dance across the global stage. Every move a calculated risk, every thought a weapon in this silent war. Light, the self-proclaimed god of a new world, now faced his ultimate adversary, a mind as sharp and unyielding as his own. The world watched, unknowingly, as two titans, each convinced of their own justice, prepared for a duel that would reshape the very definition of right and wrong, life and death.",
+      "definition": "Section theme from chapter 2",
+      "aliases": [],
+      "first_chapter": 2
+    }
+  ],
+  "callbacks": [
+    {
+      "callback_id": "cb-1-1",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Light's initial experiments with the Death Note",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-1-2",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "The specific rule about writing a name and cause of death",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-1-3",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Light's conviction that he is creating a perfect world",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-1-4",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Ryuk's detached amusement",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-1",
+      "setup_chapter": 2,
+      "payoff_chapter": 2,
+      "text": "L's iconic posture and love for sweets",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-2",
+      "setup_chapter": 2,
+      "payoff_chapter": 2,
+      "text": "L's immediate deduction that Kira is in the Kanto region of Japan",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-3",
+      "setup_chapter": 2,
+      "payoff_chapter": 2,
+      "text": "The ethical clash between Kira's absolute justice and L's pursuit of due process",
+      "status": "open"
+    },
+    {
+      "callback_id": "cb-2-4",
+      "setup_chapter": 2,
+      "payoff_chapter": 2,
+      "text": "The high stakes of their intellectual duel",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-1-payoff",
+      "setup_chapter": 1,
+      "payoff_chapter": 2,
+      "text": "Carry forward the action from 'The Shinigami's Gift: A New God's Dawn'.",
+      "status": "open"
+    },
+    {
+      "callback_id": "chapter-2-payoff",
+      "setup_chapter": 2,
+      "payoff_chapter": 3,
+      "text": "Carry forward the action from 'The World's Greatest Mind: L's Shadow Emerges'.",
+      "status": "open"
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "fact-1-0",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-1",
+      "text": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent.",
+      "citation_id": "cfpb-budgeting-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-1-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 1,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-0",
+      "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+      "citation_id": "treasury-savings-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-1",
+      "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+      "citation_id": "sec-investor-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    },
+    {
+      "fact_id": "fact-2-2",
+      "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+      "citation_id": "fdic-credit-0",
+      "chapter_introduced": 2,
+      "confidence": 0.8
+    }
+  ],
+  "tone_profile": {
+    "tone": "Storyteller",
+    "sentence_rhythm": "Mix short guidance with medium-length explanation; avoid stacked parallel triads.",
+    "diction": [
+      "scene-led",
+      "sensory",
+      "character-aware"
+    ],
+    "forbidden_phrases": [
+      "it's important to note",
+      "delve into",
+      "in today's fast-paced world",
+      "landscape of",
+      "unlock the power"
+    ],
+    "sample": "You do not need to become a different person to get better at death note; you need a system that meets you where you are."
+  },
+  "decision_log": [
+    {
+      "timestamp": "2026-05-15T17:45:40.957897+00:00",
+      "agent": "memory_keeper",
+      "decision": "Updated tonality fingerprint",
+      "rationale": "Storyteller"
+    },
+    {
+      "timestamp": "2026-05-15T17:46:40.007917+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 1",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    },
+    {
+      "timestamp": "2026-05-15T17:48:47.114872+00:00",
+      "agent": "memory_keeper",
+      "decision": "Absorbed chapter 2",
+      "rationale": "Updated concept bible and callback index after final chapter pass."
+    }
+  ]
+}

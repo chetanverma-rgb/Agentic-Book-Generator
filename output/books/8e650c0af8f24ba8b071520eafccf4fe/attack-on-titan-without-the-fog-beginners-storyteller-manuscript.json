@@ -1,0 +1,284 @@
+{
+  "brief": {
+    "topic": "Attack on Titan",
+    "reader_profile": "Beginners",
+    "tone": "Storyteller",
+    "genre": "fiction",
+    "chapters": 1,
+    "words_per_chapter": 2500,
+    "recurring_characters": [
+      "Eren",
+      "Minato",
+      "Goku"
+    ],
+    "additional_context": ""
+  },
+  "plan": {
+    "book_title": "Attack on Titan Without the Fog",
+    "subtitle": "A beginners story in a storyteller voice",
+    "tone_strategy": "Use storyteller prose across chapters, glossary, preface, afterword, and cover copy.",
+    "narrative_flow": "Open with atmosphere, pressure the characters with clues and consequences, then resolve the emotional question alongside the external mystery.",
+    "chapters": [
+      {
+        "chapter_number": 1,
+        "title": "The Bell After Rain",
+        "summary": "Advances the central conflict of Attack on Titan, deepens the recurring characters, and plants a callback for later payoff.",
+        "key_concepts": [
+          "Attack on Titan clue 1",
+          "character motive",
+          "setting detail"
+        ],
+        "callback_targets": [
+          "Bring back the clue or emotional choice introduced in chapter 1"
+        ]
+      }
+    ]
+  },
+  "front_matter": [
+    [
+      "Half-title",
+      "Attack on Titan Without the Fog"
+    ],
+    [
+      "Title page",
+      "Attack on Titan Without the Fog\nA beginners story in a storyteller voice\n\nGenerated Edition"
+    ],
+    [
+      "Copyright page",
+      "Copyright (c) 2026. ISBN: 000-0-0000000-0. Edition: Assessment MVP. All rights reserved. CIP block placeholder."
+    ],
+    [
+      "Dedication",
+      "For readers taking the first honest step."
+    ],
+    [
+      "Epigraph",
+      "Small decisions become a life when they are repeated with care."
+    ],
+    [
+      "Foreword",
+      "This fiction book is designed for beginners and keeps a storyteller tone from first page to back cover."
+    ],
+    [
+      "Preface",
+      "This book favors usable clarity over performance. Each chapter closes with a decision small enough to carry into the week."
+    ],
+    [
+      "Acknowledgments",
+      "Created by a multi-agent AI pipeline with planning, retrieval, memory, humanization, editing, fact checking, and assembly stages."
+    ],
+    [
+      "Introduction",
+      "You are about to build a working relationship with attack on titan, one chapter at a time."
+    ]
+  ],
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "The Bell After Rain",
+      "summary": "Advances the central conflict of Attack on Titan, deepens the recurring characters, and plants a callback for later payoff.",
+      "sections": [
+        "Opening Image",
+        "Clue",
+        "Character Pressure",
+        "Hook"
+      ],
+      "body": "Chapter 1: The Bell After Rain\n\nRain had left the hill town shining like a secret someone had almost told. Eren noticed it first in the square: the clock above the tea shop had stopped at 4:17, though every bell in town insisted it was nearly evening.\n\nMinato arrived with his coat buttoned wrong and a folded notice tucked inside his sleeve. He tried to smile before speaking, which told Eren the news was worse than he wanted it to be.\n\n'The Bell After Rain does not sound like an accident,' Eren said. The words felt too large for the quiet street, but once they were spoken, the town seemed to lean closer.\n\nAdvances the central conflict of Attack on Titan, deepens the recurring characters, and plants a callback for later payoff.\n\nThe first clue was small enough to dismiss: a streak of blue wax on the clockmaker's step, the same color as the candles burned every year for the founders' vigil. The second clue was harder to ignore. Someone had scratched Eren's initials into the brass plate beneath the stopped clock.\n\nMinato wanted to go to the constable. Eren wanted one honest minute to think. Between those two wants sat the real trouble: years ago, before either of them had learned how silence grows teeth, they had promised never to enter the clock tower again.\n\nInside the tower, the air smelled of dust, rainwater, and old metal. Every stair complained under their feet. Halfway up, Minato touched the wall and came away with blue wax on his thumb.\n\nThe room at the top was not empty. A ledger lay open on the workbench, its pages curled from damp. Names filled the left column; debts filled the right. At the bottom, in a hand Eren recognized from childhood, someone had written: paid when the bell returns.\n\nEren did not say what the handwriting meant. Not yet. Stories in hill towns were dangerous when spoken too early, and this one had already found its way into the machinery.\n\nLater, when Eren tried to make sense of the ledger, one practical detail mattered: Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.\n\nBy the time they climbed down, the square had filled with lamplight. Minato walked beside Eren without asking the question both of them could hear.\n\nThe stopped clock watched them from above the tea shop. Then, once, softly enough that only the guilty would notice, it ticked.\n\nPicture Eren at the end of an ordinary week, not a dramatic turning point. The question is not whether attack on titan has suddenly become easy; it is whether one decision now has a name, a place, and a next step.\n\nFor beginners, the useful move is to make the invisible visible. Write the choice on paper, attach a number or deadline to it, and notice what becomes less vague once it is outside your head.\n\nA second pass through the idea should feel calmer than the first. If chapter 1 gives you a rule, test it against a normal Tuesday: a bill, a delay, a tempting shortcut, or a conversation with Minato.\n\nThe trade-off deserves plain language. You are usually choosing between comfort now, flexibility later, and the emotional cost of keeping too many loose ends open.\n\nOne practical checkpoint is enough: decide what you will review, when you will review it, and what would count as progress. That keeps attack on titan from becoming an abstract project with no handle.\n\nThe chapter's idea also needs a boundary. It should help you act, not invite you to monitor every detail of your life. A good system leaves room for being human.\n\nBefore moving on, translate the concept into one sentence you would actually say out loud. If it sounds stiff, simplify it. If it sounds honest, it is probably ready to use.\n\nContinuity matters here. The decision in this chapter should make the next chapter easier to enter, because the book is building judgment rather than collecting tips.\n\nEren does not solve everything in one scene. The better story is smaller: a pause, a clearer question, and one action taken before the old habit can gather speed.\n\nBy the time Minato appears in the conversation, the lesson has moved from advice into behavior. That is where a book begins to feel lived in.\n\nBy the close of the scene, the lesson should feel less like a rule and more like a choice someone could actually make.\n\nThis is where an earlier thread comes back: Bring back the clue or emotional choice introduced in chapter 1. The callback matters because money advice only works when it remembers your actual life.\n\nBefore you move on, write down the one action this chapter earned. Keep it small enough that you can do it before momentum fades.",
+      "citations": [
+        {
+          "source_id": "treasury-savings-0",
+          "title": "U.S. Treasury: Savings Bonds and Saving Basics",
+          "author": null,
+          "url": "https://treasurydirect.gov/",
+          "publisher": "U.S. Department of the Treasury",
+          "year": 2025,
+          "excerpt": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses."
+        },
+        {
+          "source_id": "fdic-credit-0",
+          "title": "FDIC Money Smart: Credit Reports and Scores",
+          "author": null,
+          "url": "https://www.fdic.gov/resources/consumers/money-smart/",
+          "publisher": "Federal Deposit Insurance Corporation",
+          "year": 2025,
+          "excerpt": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles."
+        },
+        {
+          "source_id": "sec-investor-0",
+          "title": "SEC Investor.gov: Beginners' Guide to Asset Allocation",
+          "author": null,
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "year": 2025,
+          "excerpt": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals."
+        },
+        {
+          "source_id": "irs-tax-0",
+          "title": "IRS: Tax Withholding Estimator Overview",
+          "author": null,
+          "url": "https://www.irs.gov/individuals/tax-withholding-estimator",
+          "publisher": "Internal Revenue Service",
+          "year": 2025,
+          "excerpt": "Tax withholding affects take-home pay and refund size. Reviewing withholding after major life changes can help reduce surprises when filing taxes."
+        },
+        {
+          "source_id": "cfpb-budgeting-0",
+          "title": "Consumer Financial Protection Bureau: Budgeting and Saving",
+          "author": null,
+          "url": "https://www.consumerfinance.gov/consumer-tools/budgeting/",
+          "publisher": "Consumer Financial Protection Bureau",
+          "year": 2025,
+          "excerpt": "A budget is a plan for how money comes in and goes out. Tracking income, bills, flexible spending, and savings goals helps households make trade-offs before money is already spent."
+        }
+      ],
+      "callbacks_used": [
+        "Bring back the clue or emotional choice introduced in chapter 1"
+      ],
+      "word_count": 811
+    }
+  ],
+  "back_matter": [
+    [
+      "Afterword",
+      "The work of attack on titan continues after the last page: review, adjust, and keep the system humane."
+    ],
+    [
+      "Appendix",
+      "Use this checklist: list income, list obligations, choose one improvement, review weekly, repeat monthly."
+    ],
+    [
+      "Glossary",
+      "Attack on Titan clue 1: Core concept for Attack on Titan.\ncharacter motive: Core concept for Attack on Titan.\nsetting detail: Core concept for Attack on Titan.\nOpening Image: Section theme from chapter 1\nClue: Section theme from chapter 1\nCharacter Pressure: Section theme from chapter 1\nHook: Section theme from chapter 1"
+    ],
+    [
+      "References",
+      "treasury-savings-0. U.S. Treasury: Savings Bonds and Saving Basics. U.S. Department of the Treasury. https://treasurydirect.gov/\nfdic-credit-0. FDIC Money Smart: Credit Reports and Scores. Federal Deposit Insurance Corporation. https://www.fdic.gov/resources/consumers/money-smart/\nsec-investor-0. SEC Investor.gov: Beginners' Guide to Asset Allocation. U.S. Securities and Exchange Commission. https://www.investor.gov/introduction-investing/investing-basics/glossary/asset-allocation\nirs-tax-0. IRS: Tax Withholding Estimator Overview. Internal Revenue Service. https://www.irs.gov/individuals/tax-withholding-estimator\ncfpb-budgeting-0. Consumer Financial Protection Bureau: Budgeting and Saving. Consumer Financial Protection Bureau. https://www.consumerfinance.gov/consumer-tools/budgeting/"
+    ],
+    [
+      "About the author",
+      "This book was generated by a modular AI book production system built for transparent orchestration and review."
+    ],
+    [
+      "Back-cover copy",
+      "A clear, storyteller guide for beginners who want attack on titan to feel less mysterious and more manageable."
+    ]
+  ],
+  "memory": {
+    "characters": [],
+    "concepts": [
+      {
+        "name": "Attack on Titan clue 1",
+        "definition": "Core concept for Attack on Titan.",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "character motive",
+        "definition": "Core concept for Attack on Titan.",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "setting detail",
+        "definition": "Core concept for Attack on Titan.",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "Opening Image",
+        "definition": "Section theme from chapter 1",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "Clue",
+        "definition": "Section theme from chapter 1",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "Character Pressure",
+        "definition": "Section theme from chapter 1",
+        "aliases": [],
+        "first_chapter": 1
+      },
+      {
+        "name": "Hook",
+        "definition": "Section theme from chapter 1",
+        "aliases": [],
+        "first_chapter": 1
+      }
+    ],
+    "callbacks": [
+      {
+        "callback_id": "cb-1-1",
+        "setup_chapter": 1,
+        "payoff_chapter": 1,
+        "text": "Bring back the clue or emotional choice introduced in chapter 1",
+        "status": "open"
+      },
+      {
+        "callback_id": "chapter-1-payoff",
+        "setup_chapter": 1,
+        "payoff_chapter": 2,
+        "text": "Carry forward the action from 'The Bell After Rain'.",
+        "status": "open"
+      }
+    ],
+    "facts": [
+      {
+        "fact_id": "fact-1-0",
+        "text": "Savings tools differ in liquidity, risk, and purpose. Emergency savings should generally remain accessible enough to cover unexpected expenses.",
+        "citation_id": "treasury-savings-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-1-1",
+        "text": "Credit reports summarize borrowing and repayment history. Paying bills on time and keeping debt manageable are common factors associated with healthier credit profiles.",
+        "citation_id": "fdic-credit-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      },
+      {
+        "fact_id": "fact-1-2",
+        "text": "Asset allocation means dividing investments among categories such as stocks, bonds, and cash. The mix should reflect risk tolerance, time horizon, and financial goals.",
+        "citation_id": "sec-investor-0",
+        "chapter_introduced": 1,
+        "confidence": 0.8
+      }
+    ],
+    "tone_profile": {
+      "tone": "Storyteller",
+      "sentence_rhythm": "Mix short guidance with medium-length explanation; avoid stacked parallel triads.",
+      "diction": [
+        "scene-led",
+        "sensory",
+        "character-aware"
+      ],
+      "forbidden_phrases": [
+        "it's important to note",
+        "delve into",
+        "in today's fast-paced world",
+        "landscape of",
+        "unlock the power"
+      ],
+      "sample": "You do not need to become a different person to get better at attack on titan; you need a system that meets you where you are."
+    },
+    "decision_log": [
+      {
+        "timestamp": "2026-05-13T21:11:44.771883+00:00",
+        "agent": "memory_keeper",
+        "decision": "Updated tonality fingerprint",
+        "rationale": "Storyteller"
+      },
+      {
+        "timestamp": "2026-05-13T21:11:52.244430+00:00",
+        "agent": "memory_keeper",
+        "decision": "Absorbed chapter 1",
+        "rationale": "Updated concept bible and callback index after final chapter pass."
+      }
+    ]
+  },
+  "artifact_base_name": "attack-on-titan-without-the-fog-beginners-storyteller"
+}

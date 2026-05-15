@@ -1,0 +1,35 @@
+{
+  "run_id": "9144709a4aa543bea000a062f2144e97",
+  "structure": {
+    "score": 1.0,
+    "missing": [],
+    "expected_chapters": 3,
+    "actual_chapters": 3
+  },
+  "tone": {
+    "score": 1.0,
+    "markers": [
+      "scene",
+      "character",
+      "moment",
+      "remember"
+    ],
+    "target": "Storyteller"
+  },
+  "ai_tells": {
+    "score": 1.0,
+    "hits": []
+  },
+  "callbacks": {
+    "score": 1.0,
+    "callbacks_indexed": 15,
+    "callbacks_used": 9,
+    "open_callbacks": 15
+  },
+  "factuality": {
+    "score": 1.0,
+    "citation_count": 15,
+    "fabricated_reference_risk": false
+  },
+  "overall_score": 1.0
+}
